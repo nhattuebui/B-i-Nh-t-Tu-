@@ -1,0 +1,5 @@
+{
+  "name": "AI Pencil Portrait Generator",
+  "description": "An application that transforms your photos into stunning pencil portraits using AI. Upload an image, provide a prompt, and let the AI create a unique piece of art.",
+  "requestFramePermissions": []
+}
